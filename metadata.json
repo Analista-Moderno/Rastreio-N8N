@@ -1,0 +1,7 @@
+{
+  "name": "GeoRastreador N8N",
+  "description": "Envia geolocalização do dispositivo para um webhook N8N a cada minuto.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
